@@ -1,0 +1,40 @@
+.history-graph {
+  margin-top: 1rem;
+}
+
+.history-graph-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+
+.history-tab {
+  padding: 0.5rem 0.75rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #2d5a73;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  margin-bottom: -1px;
+  transition: color 0.2s;
+}
+
+.history-tab:hover {
+  color: #1a3a4a;
+}
+
+.history-tab.active {
+  color: #1a3a4a;
+  border-bottom-color: #4A90D9;
+  font-weight: 600;
+}
+
+.history-graph-empty {
+  margin: 0;
+  padding: 1rem;
+  color: #2d5a73;
+  font-size: 0.9rem;
+}

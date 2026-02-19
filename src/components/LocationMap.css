@@ -1,0 +1,35 @@
+.location-map {
+  background: rgba(255,255,255,0.5);
+  border-radius: 16px;
+  padding: 1rem;
+  border: 1px solid rgba(0,0,0,0.08);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+}
+
+.location-map h3 {
+  margin: 0 0 0.75rem 0;
+  font-size: 1rem;
+  color: #1a3a4a;
+}
+
+.location-map-frame {
+  border-radius: 12px;
+  overflow: hidden;
+  background: #1a1a2e;
+}
+
+.location-map-frame iframe {
+  display: block;
+}
+
+.location-map-link {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: #1a6aa0;
+  text-decoration: none;
+}
+
+.location-map-link:hover {
+  text-decoration: underline;
+}

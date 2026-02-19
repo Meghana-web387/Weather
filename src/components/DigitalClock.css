@@ -1,0 +1,38 @@
+.digital-clock {
+  text-align: center;
+  padding: 1rem 1.5rem;
+  background: rgba(255,255,255,0.5);
+  border-radius: 16px;
+  border: 1px solid rgba(0,0,0,0.08);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+
+.digital-clock-time {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 2px;
+  font-variant-numeric: tabular-nums;
+}
+
+.digital-clock .digit {
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
+  font-weight: 700;
+  color: #1a3a4a;
+}
+
+.digital-clock .separator {
+  font-size: clamp(1.4rem, 4vw, 2.2rem);
+  color: #2d5a73;
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0.4; }
+}
+
+.digital-clock-date {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #2d5a73;
+}

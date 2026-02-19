@@ -1,0 +1,97 @@
+.current-weather {
+  background: rgba(255,255,255,0.5);
+  border-radius: 16px;
+  padding: 1.5rem;
+  border: 1px solid rgba(0,0,0,0.08);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+}
+
+.current-weather.loading,
+.current-weather.error {
+  color: #1a3a4a;
+  padding: 2rem;
+  text-align: center;
+}
+
+.current-weather.error {
+  color: #c62828;
+}
+
+.current-weather-header {
+  margin-bottom: 1rem;
+}
+
+.current-weather-header h2 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1.1rem;
+  color: #1a3a4a;
+}
+
+.location-name {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #2d5a73;
+}
+
+.current-weather-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.temp-block {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.condition-icon {
+  width: 64px;
+  height: 64px;
+}
+
+.temp-block .temp {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #1a3a4a;
+}
+
+.temp-block .feels {
+  display: block;
+  font-size: 0.85rem;
+  color: #2d5a73;
+}
+
+.condition-text {
+  margin: 0;
+  font-size: 1rem;
+  color: #2d5a73;
+}
+
+.current-weather-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 0.75rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(0,0,0,0.1);
+}
+
+.current-weather-details .detail {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  font-size: 0.85rem;
+}
+
+.current-weather-details .detail span:first-child {
+  color: #2d5a73;
+  opacity: 0.9;
+}
+
+.current-weather-details .detail span:last-child {
+  color: #1a3a4a;
+  font-weight: 500;
+}

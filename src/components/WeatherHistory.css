@@ -1,0 +1,53 @@
+.weather-history {
+  background: rgba(255,255,255,0.5);
+  border-radius: 16px;
+  padding: 1.5rem;
+  border: 1px solid rgba(0,0,0,0.08);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+}
+
+.weather-history h2 {
+  margin: 0 0 1rem 0;
+  font-size: 1.1rem;
+  color: #1a3a4a;
+}
+
+.history-controls {
+  margin-bottom: 1rem;
+}
+
+.history-controls label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+  color: #2d5a73;
+}
+
+.history-controls input[type="date"] {
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.15);
+  background: rgba(255,255,255,0.9);
+  color: #1a3a4a;
+  max-width: 200px;
+}
+
+.history-summary {
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  color: #2d5a73;
+}
+
+.history-summary strong {
+  color: #1a3a4a;
+}
+
+.history-status {
+  margin: 0;
+  color: #2d5a73;
+}
+
+.history-status.error {
+  color: #c62828;
+}
